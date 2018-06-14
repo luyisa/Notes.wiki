@@ -54,7 +54,7 @@ Finish the installation of python 3.6.
 ## 3. Set python version from v2.7.5 to v3.6
 ***
 
-3. Python 2.7.5 and Python 3.6 both exist on linux os, as Python 2.7.5 is required and installed by yum, but I need python 3.6, so need to add soft link to direct to python v3.6.
+Python 2.7.5 and Python 3.6 both exist on linux os, as Python 2.7.5 is required and installed by yum, but I need python 3.6, so need to add soft link to direct to python v3.6.
 `cd /usr/bin
 ll python*
 mv /usr/bin/python /usr/bin/python.bak
