@@ -1,3 +1,8 @@
+
+***
+## 1. Install yum and update its repository## 
+***
+
 Note all the steps to setup one dev environment on new Linux platform.
 1. Install yum and update its repository
 1.1 Uninstall yum of the new Linux os:
@@ -26,10 +31,9 @@ and type replace code to change all $releasever to correct version number under 
 1.7 Use `yum clean all` and `yum makecache` to clean and rebuild 
 
 ***
-
-
+## 2. Install Python 3.6
 ***
-2. Install Python 3.6
+
 2.1 Install python required libs:
 `yum install openssl-devel bzip2-devel expat-devel gdbm-devel readline-devel sqlite-devel`
 `yum -y install openssl-static
@@ -47,10 +51,8 @@ make install`
 Finish the installation of python 3.6.
 
 ***
-
-
+## 3. Set python version from v2.7.5 to v3.6
 ***
-
 
 3. Python 2.7.5 and Python 3.6 both exist on linux os, as Python 2.7.5 is required and installed by yum, but I need python 3.6, so need to add soft link to direct to python v3.6.
 `cd /usr/bin
