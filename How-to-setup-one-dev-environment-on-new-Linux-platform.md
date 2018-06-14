@@ -6,4 +6,21 @@ And check if the yum has been uninstall clean:
 `rpm -qa|grep yum`
 
 2. Download required yum and all its related rpm packages:
-`wget `
+`wget http://mirrors.163.com/centos/7.5.1804/os/x86_64/Packages/yum-3.4.3-158.el7.centos.noarch.rpm
+wget http://mirrors.163.com/centos/7.5.1804/os/x86_64/Packages/yum-metadata-parser-1.1.4-10.el7.x86_64.rpm
+wget https://mirrors.edge.kernel.org/centos/7.5.1804/os/x86_64/Packages/yum-plugin-fastestmirror-1.1.31-45.el7.noarch.rpm`
+
+3. Install yum and related rpm packages:
+`rpm -ivh yum-*`
+
+4. Get Redhat repository:
+`wget http://mirrors.163.com/.help/CentOS7-Base-163.repo`
+
+5. Modify repo file with the correct OS version:
+`vim CentOS7-Base-163.repo` 
+and type replace code to change all $releasever to correct version number under vim mode:
+`:1,$s/$releasever/7.5.1804/g`
+
+6. Use `yum repolist` to check current repolist
+
+7. Use `yum clean all` and `yum makecache` to clean and rebuild 
