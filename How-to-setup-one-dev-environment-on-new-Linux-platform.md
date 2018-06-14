@@ -77,7 +77,7 @@ Modify 'export PATH' line, add python bin dir into this line.<br/>
 
 
 ***
-Kinds of linux shells 
+## Kinds of linux shells 
 ***
 1. The commands to check current shell:<br/>
 `echo $SHELL`<br/>
