@@ -5,10 +5,10 @@
 
 Note all the steps to setup one dev environment on new Linux platform.
 
-1.1 Uninstall yum of the new Linux os:
-`rpm -qa|grep yum|xargs rpm -e --nodeps`
-And check if the yum has been uninstall clean:
-`rpm -qa|grep yum`
+1.1 Uninstall yum of the new Linux os:</br>
+`rpm -qa|grep yum|xargs rpm -e --nodeps`</br>
+And check if the yum has been uninstall clean:</br>
+`rpm -qa|grep yum`</br>
 
 1.2 Download required yum and all its related rpm packages:
 `wget http://mirrors.163.com/centos/7.5.1804/os/x86_64/Packages/yum-3.4.3-158.el7.centos.noarch.rpm
