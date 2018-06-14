@@ -1,26 +1,60 @@
 Note all the steps to setup one dev environment on new Linux platform.
-
-1. Uninstall yum of the new Linux os:
+1. Install yum and update its repository
+1.1 Uninstall yum of the new Linux os:
 `rpm -qa|grep yum|xargs rpm -e --nodeps`
 And check if the yum has been uninstall clean:
 `rpm -qa|grep yum`
 
-2. Download required yum and all its related rpm packages:
+1.2 Download required yum and all its related rpm packages:
 `wget http://mirrors.163.com/centos/7.5.1804/os/x86_64/Packages/yum-3.4.3-158.el7.centos.noarch.rpm
 wget http://mirrors.163.com/centos/7.5.1804/os/x86_64/Packages/yum-metadata-parser-1.1.4-10.el7.x86_64.rpm
 wget https://mirrors.edge.kernel.org/centos/7.5.1804/os/x86_64/Packages/yum-plugin-fastestmirror-1.1.31-45.el7.noarch.rpm`
 
-3. Install yum and related rpm packages:
+1.3 Install yum and related rpm packages:
 `rpm -ivh yum-*`
 
-4. Get Redhat repository:
+1.4 Get Redhat repository:
 `wget http://mirrors.163.com/.help/CentOS7-Base-163.repo`
 
-5. Modify repo file with the correct OS version:
+1.5 Modify repo file with the correct OS version:
 `vim CentOS7-Base-163.repo` 
 and type replace code to change all $releasever to correct version number under vim mode:
 `:1,$s/$releasever/7.5.1804/g`
 
-6. Use `yum repolist` to check current repolist
+1.6 Use `yum repolist` to check current repolist
 
-7. Use `yum clean all` and `yum makecache` to clean and rebuild 
+1.7 Use `yum clean all` and `yum makecache` to clean and rebuild 
+
+***
+
+
+***
+2. Install Python 3.6
+2.1 Install python required libs:
+`yum install openssl-devel bzip2-devel expat-devel gdbm-devel readline-devel sqlite-devel`
+`yum -y install openssl-static
+yum -y install xz lzma xz-devel
+yum -y install tk tk-devel`
+
+2.2 Install compiler - g++ gcc:
+`yum install gcc g++`
+
+2.3. Compile and make python source code:
+`./configure --prefix=/usr/python
+make
+make install`
+
+Finish the installation of python 3.6.
+
+***
+
+
+***
+
+
+3. Python 2.7.5 and Python 3.6 both exist on linux os, as Python 2.7.5 is required and installed by yum, but I need python 3.6, so need to add soft link to direct to python v3.6.
+`cd /usr/bin
+ll python*
+mv /usr/bin/python /usr/bin/python.bak
+ln -s /usr/python/bin/python3 /usr/bin/python`
+
