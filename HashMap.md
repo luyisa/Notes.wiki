@@ -8,6 +8,15 @@
     * Get<br/>
         > -> 输入的Key做一次Hash映射，得到对应的index<br/>
         > -> 后插入的Entry被查找的可能性更大<br/>
+* HashMap 到某临界条件时会resize<br/>
+    * Capacity - HashMap 当前长度<br/>
+    * LoadFactor - 默认值0.75f<br/>
+    * HashMap.Size >= Capacity * LoadFactor （resize的条件）<br/>
+* Resize的操作方法<br/>
+    * 扩容： 生成新的Entry空数组，长度为原长度的2倍  <br/>
+    * **ReHash**：遍历原Entry数组，把所有原Entry重新Hash到新的数组中，重新生成index<br/>
+* HashMap非线程安全，Rehash在并发情况下可能会导致链表产生环<br/>
+* 高并发情景下，一般使用ConcurrentHashMap<br/>
 
 * 因为使用头插法在多线程的情况下可能会出现死循环，专栏的下一篇文章里面有说到。JDK8使用尾插法，并且改进了扩容算法，解决了死循环的问题<br/>
 
