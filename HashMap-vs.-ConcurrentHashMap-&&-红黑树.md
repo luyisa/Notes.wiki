@@ -28,10 +28,13 @@
 ## ConcurrentHashMap
 ***
 * 高并发情景下，一般使用ConcurrentHashMap<br/>
-
+* 针对HashMap线程安全问题，可以考虑HashTable | Collections.synchronizedMap，但读写操作会对整个集合加锁，阻塞其他邢伟，对性能造成较大影响<br/>
+* Segment(HashMap对象） - HashEntry数组，ConcurrentHashMap= 2^n * Segment(二级哈希表）<br/>
+* 每个segment都有独立的锁 （在保证线程安全的同时降低锁的粒度）<br/>
+* JDK1.8的concurrentHashMap使用的是红黑树+散列表
 
 ***
 ## 红黑树
 ***
 
-* 链表长度超过8的时候转换成 -- **红黑树**（java8中增加了红黑树）<br/>
+* 链表长度超过8的时候转换成 -- **红黑树**（java8中增加了红黑树）<br/
