@@ -26,9 +26,11 @@ And check if the yum has been uninstall clean:<br/>
 and type replace code to change all $releasever to correct version number under vim mode:<br/>
 `:1,$s/$releasever/7.5.1804/g`<br/>
 
-6. Use `yum repolist` to check current repolist
+6. Cope 'CentOS7-Base-163.repo' to '/etc/yum.repo.d'
 
-7. Use `yum clean all` and `yum makecache` to clean and rebuild 
+7. Use `yum repolist` to check current repolist
+
+8. Use `yum clean all` and `yum makecache` to clean and rebuild 
 
 ***
 ## Install Python 3.6
