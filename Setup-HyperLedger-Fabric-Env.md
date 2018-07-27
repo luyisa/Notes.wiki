@@ -32,8 +32,25 @@ and type replace code to change all $releasever to correct version number under 
 8. Use `yum clean all` and `yum makecache` to clean and rebuild 
 
 ***
-Install Docker
+# Install Docker
 ***
 1. `# yum -y install lvm2 device-mapper device-mapper-persistent-data device-mapper-event device-mapper-libs device-mapper-event-libs`
 2. `wget https://download.docker.com/linux/centos/docker-ce.repo -O /etc/yum.repos.d/docker-ce.repo`
-3. 
+3. Two repo files will be download, delete the smaller one, rename the larger one to 'docker-ce.repo'<br/>
+` yum list docker-ce --showduplicates | sort -r <br/>`
+`yum install docker-ce-<VERSION STRING>`<br/>
+
+Reference Link: https://docs.docker.com/install/linux/docker-ce/centos/#upgrade-docker-ce
+
+
+***
+# Install GO
+***
+1. `curl -LO https://storage.googleapis.com/golang/go1.10.3.linux-amd64.tar.gz`<br/>
+2. Cope this tar into '/usr/local', and extract<br/>
+`tar -C /usr/local -xzf go1.10.3.linux-amd64.tar.gz`
+3. Add into Env<br/>
+`export PATH=$PATH:/usr/local/go/bin` or add into system profile <br/>
+`vi ~/.bash_profile`
+
+Reference Link: https://golang.org/doc/install?download=go1.10.3.linux-amd64.tar.gz
