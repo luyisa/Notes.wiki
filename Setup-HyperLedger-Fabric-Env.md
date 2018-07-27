@@ -30,3 +30,10 @@ and type replace code to change all $releasever to correct version number under 
 7. Use `yum repolist` to check current repolist
 
 8. Use `yum clean all` and `yum makecache` to clean and rebuild 
+
+***
+Install Docker
+***
+1. `# yum -y install lvm2 device-mapper device-mapper-persistent-data device-mapper-event device-mapper-libs device-mapper-event-libs`
+2. `wget https://download.docker.com/linux/centos/docker-ce.repo -O /etc/yum.repos.d/docker-ce.repo`
+3. 
