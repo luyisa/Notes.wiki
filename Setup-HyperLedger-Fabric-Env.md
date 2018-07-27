@@ -37,7 +37,7 @@ and type replace code to change all $releasever to correct version number under 
 1. `# yum -y install lvm2 device-mapper device-mapper-persistent-data device-mapper-event device-mapper-libs device-mapper-event-libs`
 2. `wget https://download.docker.com/linux/centos/docker-ce.repo -O /etc/yum.repos.d/docker-ce.repo`
 3. Two repo files will be download, delete the smaller one, rename the larger one to 'docker-ce.repo'<br/>
-` yum list docker-ce --showduplicates | sort -r <br/>`
+` yum list docker-ce --showduplicates | sort -r` <br/>
 `yum install docker-ce-<VERSION STRING>`<br/>
 
 Reference Link: https://docs.docker.com/install/linux/docker-ce/centos/#upgrade-docker-ce
@@ -54,3 +54,23 @@ Reference Link: https://docs.docker.com/install/linux/docker-ce/centos/#upgrade-
 `vi ~/.bash_profile`
 
 Reference Link: https://golang.org/doc/install?download=go1.10.3.linux-amd64.tar.gz
+
+
+***
+Install NodeJS
+
+***
+1. Get Nodejs latest stable version >8.9 
+`wget http://nodejs.org/dist/v9.6.0/node-v9.6.0.tar.gz`
+2. Extract and install prerequisite
+`yum install gcc gcc-c++`
+3. Upgrade gcc version
+`wget http://ftp.gnu.org/gnu/gcc/gcc-7.1.0/gcc-7.1.0.tar.gz`<br/>
+`tar -xvf gcc-7.1.0.tar.gz`<br/>
+`cd gcc-7.1.0`<br/>
+`./contrib/download_prerequisites`<br/>
+` mkdir gcc-make-7.1.0`<br/>
+`cd gcc-make-7.1.0`<br/>
+`../configure -enable-checking=release -enable-languages=c,c++ -disable-multilib`<br/>
+
+
