@@ -1,3 +1,5 @@
+Document steps on Git, if have account and more rich UI experience, please access - https://github.com/luyisa/Notes/wiki/Setup-HyperLedger-Fabric-Env-On-RedHat-v7
+
 ***
 ## Install yum and update its repository
 ***
