@@ -39,8 +39,19 @@ and type replace code to change all $releasever to correct version number under 
 3. Two repo files will be download, delete the smaller one, rename the larger one to 'docker-ce.repo'<br/>
 ` yum list docker-ce --showduplicates | sort -r` <br/>
 `yum install docker-ce-<VERSION STRING>`<br/>
-
-Reference Link: https://docs.docker.com/install/linux/docker-ce/centos/#upgrade-docker-ce
+4. Start docker
+> `systemctl enable docker`<br/>
+> `systemctl start docker`<br/>
+5. Install EPEL repository
+`yum install epel-release`<br/>
+6. Install python pip
+`yum install -y python-pip`<br/>
+7. Install docker-compose by pip
+`pip install docker-compose`<br/>
+ 
+Reference Link: 
+> https://docs.docker.com/install/linux/docker-ce/centos/#upgrade-docker-ce
+> https://www.linuxhelp.com/how-to-install-docker-compose-on-centos-7/
 
 
 ***
@@ -60,17 +71,28 @@ Reference Link: https://golang.org/doc/install?download=go1.10.3.linux-amd64.tar
 Install NodeJS
 
 ***
-1. Get Nodejs latest stable version >8.9 
-`wget http://nodejs.org/dist/v9.6.0/node-v9.6.0.tar.gz`
-2. Extract and install prerequisite
+1. Extract and install prerequisite
 `yum install gcc gcc-c++`
-3. Upgrade gcc version
-`wget http://ftp.gnu.org/gnu/gcc/gcc-7.1.0/gcc-7.1.0.tar.gz`<br/>
-`tar -xvf gcc-7.1.0.tar.gz`<br/>
-`cd gcc-7.1.0`<br/>
-`./contrib/download_prerequisites`<br/>
-` mkdir gcc-make-7.1.0`<br/>
-`cd gcc-make-7.1.0`<br/>
-`../configure -enable-checking=release -enable-languages=c,c++ -disable-multilib`<br/>
+2. Upgrade gcc version
+> `wget http://ftp.gnu.org/gnu/gcc/gcc-7.1.0/gcc-7.1.0.tar.gz`<br/>
+> `tar -xvf gcc-7.1.0.tar.gz`<br/>
+> `cd gcc-7.1.0`<br/>
+> `./contrib/download_prerequisites`<br/>
+> ` mkdir gcc-make-7.1.0`<br/>
+> `cd gcc-make-7.1.0`<br/>
+> `../configure -enable-checking=release -enable-languages=c,c++ -disable-multilib`<br/>
+3. Install Nodejs
+> Add the NodeSource repository to our system `curl -sL https://rpm.nodesource.com/setup_8.x | sudo bash -`<br/>
+> `yum install nodejs`<br/>
+> Check version of NodeJS and NPM
+
+
+***
+# Install Hyperledger Fabric
+***
+1. Install Git `yum install git`
+2. 'git clone -b master https://github.com/hyperledger/fabric-samples.git'
+3. Follow this guide - http://hyperledger-fabric.readthedocs.io/en/latest/build_network.html
+
 
 
