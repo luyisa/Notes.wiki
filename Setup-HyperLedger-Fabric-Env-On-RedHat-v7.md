@@ -92,7 +92,8 @@ Install NodeJS
 ***
 1. Install Git `yum install git`
 2. 'git clone -b master https://github.com/hyperledger/fabric-samples.git'
-3. Follow this guide - http://hyperledger-fabric.readthedocs.io/en/latest/build_network.html
+3. Follow this guide for the further study <br/>
+   - http://hyperledger-fabric.readthedocs.io/en/latest/build_network.html
 
 
 
