@@ -96,6 +96,11 @@ Install NodeJS
 2. 'git clone -b master https://github.com/hyperledger/fabric-samples.git'
 3. Follow this guide for the further study <br/>
    - http://hyperledger-fabric.readthedocs.io/en/latest/build_network.html
+4. For Mac, in order to install sample network docker images, short URI link can't be used on inner PC, please use long link to replace <br/>
+` <$ curl -sSL http://bit.ly/2ysbOFE | bash -s 1.2.0> 
+-->>>
+ <$ curl -sSL https://raw.githubusercontent.com/hyperledger/fabric/release-1.2/scripts/bootstrap.sh | bash -s 1.2.0 1.2.0 0.4.10`
+   - Reference Link: https://zhuanlan.zhihu.com/p/41049472
 
 
 
