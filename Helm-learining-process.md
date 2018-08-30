@@ -26,4 +26,5 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 brew install caskroom/cask/brew-cask
 # Install docker toolbox
 brew cask install docker-toolbox
+[Install docker toolbox link](https://stackoverflow.com/questions/32744780/install-docker-toolbox-on-a-mac-via-command-line)
 
