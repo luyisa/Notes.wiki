@@ -1,3 +1,6 @@
+
+***
+### Frequently used commands:
 * `brew install kubernetes-helm`
 * `brew install kubectl`
 
@@ -12,3 +15,15 @@ here are the steps we came up with **NOTE: if you tried downloading or installin
    * Close installer and run the uninstaller.tool file. DO NOT DELETE THE INSTALLER DEVICE
    * Go to System Preferences -> Security and Privacy -> General and approve the blocked software from ‘Oracle America’
    * Run the install from the same .pkg file, it should now complete successfully
+
+
+***
+### Install Docker Toolbox via brew/cask
+
+# Install Homebrew
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+# Install Cask
+brew install caskroom/cask/brew-cask
+# Install docker toolbox
+brew cask install docker-toolbox
+
