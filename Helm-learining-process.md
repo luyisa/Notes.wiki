@@ -20,11 +20,11 @@ here are the steps we came up with **NOTE: if you tried downloading or installin
 ***
 ### Install Docker Toolbox via brew/cask
 
-# Install Homebrew
+* Install Homebrew
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-# Install Cask
+* Install Cask
 brew install caskroom/cask/brew-cask
-# Install docker toolbox
+* Install docker toolbox
 brew cask install docker-toolbox
 [Install docker toolbox link](https://stackoverflow.com/questions/32744780/install-docker-toolbox-on-a-mac-via-command-line)
 
