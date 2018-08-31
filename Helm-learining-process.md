@@ -3,6 +3,9 @@
 ### Frequently used commands:
 * `brew install kubernetes-helm`
 * `brew install kubectl`
+* `docker info`  - get basic information of docker
+* `kubectl describe pod tiller -n kube-system` - 查看单个pod的状态
+* http://www.cnblogs.com/lynsyklate/p/9440519.html -- install different version of minikube
 
 
 ***
