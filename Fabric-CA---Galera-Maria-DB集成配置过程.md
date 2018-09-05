@@ -9,8 +9,14 @@ Version: V1.1
 ## 2.1 Setup Minikube
 ### 2.1.1 Install Virtual Box (required virtual tool)
 * [Link to download VirtulBox tool](https://download.virtualbox.org/virtualbox/5.2.18/VirtualBox-5.2.18-124319-OSX.dmg)
->  Note - Virtual box will meet with security permission issue on Mac, please follow the guide to install this required tool
-￼￼
+>  Note - Virtual box will meet with security permission issue on Mac, please follow the guide to install this required tool <br/>
+_> * Download VirtualBox 5.2 installer<br/>_
+_> * Run the DMG, this creates a device<br/>_
+_> * Attempt to install from .pkg file, it will fail at the validation step<br/>_
+_> * Close installer and run the uninstaller.tool file. DO NOT DELETE THE INSTALLER DEVICE<br/>_
+_> * Go to System Preferences -> Security and Privacy -> General and approve the blocked software from ‘Oracle America’<br/>_
+_> * Run the install from the same .pkg file, it should now complete successfully<br/>_
+
 ### 2.1.2 Install Minikube
 * Follow the guide to install minikube - https://kubernetes.io/docs/setup/minikube/<br/>
 _Note: If minikube can’t be started normally, especially for 0.28.2, please change to another version. Following commands will help to clear minikube environment<br/>_
