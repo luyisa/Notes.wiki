@@ -17,6 +17,7 @@ kubectl get secret -n kube-system platform-oidc-credentials -o json | jq .data.O
 
 curl -i -k -X POST -u oauthadmin:$OAUTH2_CLIENT_REGISTRATION_SECRET -H "Content-Type: application/json" --data @platform-oidc-registration.json https://9.47.152.179:8443/idauth/oidc/endpoint/OP/registration
 
+```
 {
     "token_endpoint_auth_method": "client_secret_basic",
     "client_id": "test3",
@@ -33,3 +34,4 @@ curl -i -k -X POST -u oauthadmin:$OAUTH2_CLIENT_REGISTRATION_SECRET -H "Content-
     "trusted_uri_prefixes": ["http://localhost:3000","https://9.47.152.179:8443"],
     "redirect_uris": ["http://localhost:8080/auth/callback"]
 }
+```
